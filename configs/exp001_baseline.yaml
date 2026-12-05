@@ -1,0 +1,22 @@
+experiment:
+  name: exp01_baseline
+  description: Baseline LoRA fine-tuning
+
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+
+training:
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  epochs: 3
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+
+model:
+  freeze_vision: true
+
+evaluation:
+  iou_threshold: 0.5

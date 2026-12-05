@@ -1,0 +1,49 @@
+experiment:
+  name: exp004_lora_r32_vit_last4_epoches12
+  description: LoRA rank 32 with partial fine-tuning of the last 4 Vision Transformer blocks
+
+model:
+  path: models/MinerU2.5-Pro-2605-1.2B
+
+data:
+  train: data/mineru_layout/train/annotations.jsonl
+  val: data/mineru_layout/val/annotations.jsonl
+
+training:
+  seed: 42
+  epochs: 12
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 0.00005
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  bf16: true
+
+lora:
+  rank: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+vision:
+  enabled: true
+  unfreeze_last_n_blocks: 4
+  learning_rate: 0.00001
+  weight_decay: 0.01
+
+evaluation:
+  iou_threshold: 0.5
+  image_size: 1036
+  limit: 0
+
+output:
+  root: outputs/experiments
