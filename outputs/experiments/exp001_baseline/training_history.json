@@ -1,0 +1,23 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.153743257658784,
+    "val_loss": 0.6346616836800953,
+    "global_step": 74,
+    "learning_rate": 7.956965142884677e-05
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.5998253370254581,
+    "val_loss": 0.5112643843503368,
+    "global_step": 148,
+    "learning_rate": 2.740002844517651e-05
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.5188600441873109,
+    "val_loss": 0.49560483388028626,
+    "global_step": 222,
+    "learning_rate": 0.0
+  }
+]

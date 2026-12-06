@@ -1,0 +1,8231 @@
+[
+  {
+    "page": "1301719_vlm_response__page_0001",
+    "predictions": [
+      {
+        "bbox": [
+          126,
+          91,
+          860,
+          196
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          214,
+          206,
+          233
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          235,
+          396,
+          255
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          255,
+          293,
+          273
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          576,
+          254,
+          730,
+          274
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          296,
+          402,
+          334
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          336,
+          412,
+          356
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          357,
+          404,
+          376
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          575,
+          296,
+          874,
+          336
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          576,
+          337,
+          879,
+          356
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          577,
+          357,
+          877,
+          376
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          145,
+          501,
+          840,
+          560
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          452,
+          438,
+          531,
+          455
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          250,
+          456,
+          735,
+          477
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          451,
+          501,
+          534,
+          516
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          145,
+          518,
+          839,
+          539
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          437,
+          540,
+          547,
+          558
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          408,
+          580,
+          589,
+          600
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          426,
+          601,
+          571,
+          621
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          306,
+          681
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          682,
+          486,
+          702
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          586,
+          681,
+          871,
+          703
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          595,
+          705,
+          734,
+          721
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0004",
+    "predictions": [
+      {
+        "bbox": [
+          446,
+          91,
+          610,
+          112
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          159,
+          884,
+          178
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          188,
+          884,
+          226
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          131,
+          235,
+          884,
+          288
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          291,
+          882,
+          306
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          308,
+          882,
+          323
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          325,
+          882,
+          340
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          342,
+          882,
+          374
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          133,
+          384,
+          884,
+          401
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          403,
+          882,
+          434
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          436,
+          882,
+          467
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          469,
+          882,
+          485
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          487,
+          882,
+          518
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          520,
+          882,
+          552
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          554,
+          882,
+          586
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          133,
+          595,
+          884,
+          612
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          614,
+          882,
+          662
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          664,
+          882,
+          697
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          133,
+          706,
+          884,
+          723
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          725,
+          882,
+          740
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          741,
+          882,
+          756
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          150,
+          758,
+          882,
+          774
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          783,
+          884,
+          801
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          493,
+          921,
+          506,
+          934
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0076",
+    "predictions": [
+      {
+        "bbox": [
+          113,
+          91,
+          884,
+          326
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          789,
+          884,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          792,
+          884,
+          843
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          416
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          427,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          671,
+          802,
+          752
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          671,
+          802,
+          752
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          920,
+          511,
+          934
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          274,
+          884,
+          326
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          274,
+          884,
+          326
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          274,
+          884,
+          326
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          416
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          416
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          427,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          427,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          427,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          427,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          427,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          365,
+          884,
+          478
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          875,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          875,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          875,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          875,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          875,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          920,
+          511,
+          934
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          920,
+          511,
+          934
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          88,
+          113,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          88,
+          113,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          88,
+          113,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          88,
+          113,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          88,
+          113,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          88,
+          874,
+          905
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          701,
+          802,
+          723
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          701,
+          802,
+          723
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          701,
+          802,
+          723
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          701,
+          802,
+          723
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          701,
+          802,
+          723
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          487,
+          874,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          920,
+          511,
+          934
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          920,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          934
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          944
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          944
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          944
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          944
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          944
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          142
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          144
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          145
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          145
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          145
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          145
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          113,
+          884,
+          145
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          935,
+          874,
+          945
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          663
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          661,
+          874,
+          662
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          71,
+          874,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          71,
+          874,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          71,
+          874,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          71,
+          874,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          71,
+          874,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          71,
+          113,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          71,
+          113,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          71,
+          113,
+          723
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          71,
+          113,
+          726
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0002",
+    "predictions": [
+      {
+        "bbox": [
+          381,
+          89,
+          675,
+          111
+        ],
+        "category": "caption",
+        "raw_category": "table_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          121,
+          128,
+          827,
+          786
+        ],
+        "category": "table",
+        "raw_category": "table",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          492,
+          921,
+          506,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0206",
+    "predictions": [
+      {
+        "bbox": [
+          112,
+          91,
+          884,
+          143
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          395,
+          884,
+          508
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          395,
+          884,
+          508
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          513,
+          914,
+          724
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          334,
+          734,
+          722,
+          755
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          170,
+          788,
+          586,
+          808
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          827,
+          884,
+          876
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          887,
+          658,
+          907
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          482,
+          920,
+          516,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          365,
+          192,
+          569,
+          226
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          365,
+          230,
+          764,
+          263
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          370,
+          334,
+          686,
+          355
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0044",
+    "predictions": [
+      {
+        "bbox": [
+          170,
+          91,
+          856,
+          238
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          122,
+          346,
+          143
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          154,
+          651,
+          174
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          184,
+          853,
+          204
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          215,
+          674,
+          236
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          244,
+          480,
+          266
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          275,
+          657,
+          296
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          307,
+          615,
+          327
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          336,
+          384,
+          357
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          366,
+          884,
+          417
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          134,
+          434,
+          865,
+          637
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          205,
+          651,
+          851,
+          702
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          712,
+          886,
+          886
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0029",
+    "predictions": [
+      {
+        "bbox": [
+          112,
+          91,
+          884,
+          144
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          173,
+          150,
+          844,
+          556
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          568,
+          698,
+          590
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          599,
+          404,
+          620
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          630,
+          886,
+          711
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          204,
+          718,
+          852,
+          848
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          240,
+          859,
+          816,
+          880
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0038",
+    "predictions": [
+      {
+        "bbox": [
+          171,
+          91,
+          538,
+          144
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          153,
+          391,
+          174
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          183,
+          886,
+          267
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          275,
+          251,
+          294
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          306,
+          576,
+          326
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          336,
+          884,
+          387
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          397,
+          884,
+          447
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          170,
+          458,
+          675,
+          479
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          488,
+          884,
+          539
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          182,
+          550,
+          310,
+          569
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          580,
+          884,
+          631
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          641,
+          884,
+          753
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          763,
+          884,
+          844
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          170,
+          856,
+          536,
+          875
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          487,
+          920,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0060",
+    "predictions": [
+      {
+        "bbox": [
+          136,
+          104,
+          937,
+          197
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          238,
+          225,
+          817,
+          276
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          286,
+          300,
+          306
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          173,
+          317,
+          733,
+          337
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          348,
+          884,
+          429
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          439,
+          621,
+          459
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          470,
+          884,
+          581
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          591,
+          621,
+          611
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          622,
+          884,
+          764
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          775,
+          403,
+          794
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0025",
+    "predictions": [
+      {
+        "bbox": [
+          262,
+          88,
+          794,
+          407
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          226,
+          421,
+          830,
+          472
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          482,
+          884,
+          561
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          203,
+          574,
+          848,
+          771
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          170,
+          785,
+          839,
+          805
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          816,
+          884,
+          896
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          487,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0132",
+    "predictions": [
+      {
+        "bbox": [
+          306,
+          96,
+          750,
+          304
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          286,
+          323,
+          771,
+          344
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          385,
+          884,
+          435
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          310,
+          479,
+          744,
+          680
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          211,
+          700,
+          844,
+          721
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          761,
+          886,
+          873
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          483,
+          921,
+          517,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0022",
+    "predictions": [
+      {
+        "bbox": [
+          354,
+          101,
+          456,
+          116
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          354,
+          124,
+          623,
+          160
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          354,
+          161,
+          566,
+          177
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          354,
+          179,
+          440,
+          194
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          349,
+          229,
+          380,
+          256
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          346,
+          258,
+          383,
+          273
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          479,
+          230,
+          527,
+          256
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          433,
+          257,
+          574,
+          273
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          629,
+          230,
+          677,
+          256
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          616,
+          257,
+          691,
+          271
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          341,
+          312,
+          388,
+          338
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          313,
+          340,
+          417,
+          355
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          479,
+          312,
+          526,
+          338
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          453,
+          339,
+          553,
+          355
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          631,
+          298,
+          677,
+          324
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          597,
+          326,
+          710,
+          340
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          572,
+          340,
+          734,
+          353
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          610,
+          353,
+          697,
+          368
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          197,
+          408,
+          858,
+          460
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          500,
+          884,
+          552
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          591,
+          884,
+          642
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          652,
+          885,
+          856
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0133",
+    "predictions": [
+      {
+        "bbox": [
+          273,
+          100,
+          788,
+          332
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          173,
+          353,
+          881,
+          404
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          414,
+          884,
+          496
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          238,
+          514,
+          825,
+          782
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          230,
+          805,
+          825,
+          825
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          484,
+          920,
+          516,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0077",
+    "predictions": [
+      {
+        "bbox": [
+          170,
+          91,
+          654,
+          114
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          122,
+          438,
+          143
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          170,
+          184,
+          793,
+          457
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          267,
+          469,
+          731,
+          490
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          528,
+          383,
+          547
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          556,
+          884,
+          669
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          708,
+          570,
+          728
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          738,
+          885,
+          851
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0010",
+    "predictions": [
+      {
+        "bbox": [
+          172,
+          91,
+          689,
+          113
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          123,
+          884,
+          174
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          183,
+          886,
+          447
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          458,
+          308,
+          476
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          489,
+          676,
+          509
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          519,
+          883,
+          569
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          170,
+          580,
+          670,
+          600
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          611,
+          884,
+          689
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          170,
+          702,
+          790,
+          723
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          763,
+          886,
+          906
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          489,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          91,
+          884,
+          174
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0036",
+    "predictions": [
+      {
+        "bbox": [
+          111,
+          671,
+          886,
+          784
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          792,
+          886,
+          876
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          671,
+          886,
+          876
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          90,
+          886,
+          357
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          90,
+          886,
+          357
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          90,
+          886,
+          357
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          90,
+          886,
+          357
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          90,
+          886,
+          357
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          659
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          659
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          659
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          659
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          659
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          650
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          650
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          650
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          650
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          650
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          651
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          652
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          653
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          654
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          655
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          655
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          655
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          655
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          655
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          656
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          657
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          658
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          659
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          659
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          660
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          661
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          662
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          663
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          664
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          665
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          666
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          667
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          669
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          81,
+          90,
+          111,
+          668
+        ],
+        "category": "list_item",
+        "raw_category": "list_item",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0214",
+    "predictions": [
+      {
+        "bbox": [
+          281,
+          90,
+          774,
+          111
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          482,
+          920,
+          517,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0045",
+    "predictions": [
+      {
+        "bbox": [
+          111,
+          91,
+          884,
+          142
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          207,
+          884,
+          258
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          111,
+          298,
+          884,
+          350
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          116,
+          411,
+          856,
+          731
+        ],
+        "category": "image",
+        "raw_category": "image",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          251,
+          742,
+          804,
+          763
+        ],
+        "category": "caption",
+        "raw_category": "image_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          773,
+          439,
+          793
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          114,
+          803,
+          884,
+          856
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          865,
+          456,
+          884
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          921,
+          511,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301982_vlm_response__page_0012",
+    "predictions": [
+      {
+        "bbox": [
+          451,
+          154,
+          563,
+          175
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          448,
+          197,
+          567,
+          218
+        ],
+        "category": "title",
+        "raw_category": "title",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          80,
+          282,
+          765,
+          304
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          80,
+          305,
+          220,
+          324
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          80,
+          326,
+          311,
+          365
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          80,
+          368,
+          648,
+          389
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          80,
+          390,
+          648,
+          411
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          14,
+          474,
+          273,
+          496
+        ],
+        "category": "caption",
+        "raw_category": "table_caption",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          47,
+          513,
+          941,
+          892
+        ],
+        "category": "table",
+        "raw_category": "table",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          501,
+          897,
+          516,
+          914
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  },
+  {
+    "page": "1301719_vlm_response__page_0071",
+    "predictions": [
+      {
+        "bbox": [
+          111,
+          91,
+          886,
+          481
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          113,
+          519,
+          884,
+          571
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          580,
+          616,
+          601
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          611,
+          230,
+          629
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          795,
+          613,
+          884,
+          631
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          641,
+          884,
+          723
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          733,
+          230,
+          751
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          112,
+          763,
+          884,
+          814
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          172,
+          825,
+          251,
+          843
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          854,
+          880,
+          874
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          171,
+          885,
+          763,
+          905
+        ],
+        "category": "text",
+        "raw_category": "text",
+        "rotation": "<|rotate_up|>"
+      },
+      {
+        "bbox": [
+          488,
+          921,
+          509,
+          935
+        ],
+        "category": "page_number",
+        "raw_category": "page_number",
+        "rotation": "<|rotate_up|>"
+      }
+    ]
+  }
+]

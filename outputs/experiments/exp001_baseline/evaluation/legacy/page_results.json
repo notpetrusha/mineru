@@ -1,0 +1,142 @@
+[
+  {
+    "page": "1301719_vlm_response__page_0001",
+    "gt_objects": 12,
+    "pred_objects": 23,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0001.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0001_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0004",
+    "gt_objects": 24,
+    "pred_objects": 24,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0004.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0004_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0076",
+    "gt_objects": 22,
+    "pred_objects": 193,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0076.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0076_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0002",
+    "gt_objects": 18,
+    "pred_objects": 3,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0002.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0002_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0206",
+    "gt_objects": 10,
+    "pred_objects": 12,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0206.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0206_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0044",
+    "gt_objects": 14,
+    "pred_objects": 14,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0044.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0044_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0029",
+    "gt_objects": 8,
+    "pred_objects": 8,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0029.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0029_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0038",
+    "gt_objects": 16,
+    "pred_objects": 15,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0038.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0038_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0060",
+    "gt_objects": 13,
+    "pred_objects": 11,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0060.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0060_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0025",
+    "gt_objects": 7,
+    "pred_objects": 7,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0025.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0025_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0132",
+    "gt_objects": 7,
+    "pred_objects": 7,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0132.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0132_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0022",
+    "gt_objects": 6,
+    "pred_objects": 23,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0022.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0022_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0133",
+    "gt_objects": 6,
+    "pred_objects": 6,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0133.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0133_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0077",
+    "gt_objects": 9,
+    "pred_objects": 9,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0077.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0077_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0010",
+    "gt_objects": 12,
+    "pred_objects": 12,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0010.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0010_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0036",
+    "gt_objects": 16,
+    "pred_objects": 339,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0036.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0036_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0214",
+    "gt_objects": 9,
+    "pred_objects": 2,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0214.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0214_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0045",
+    "gt_objects": 12,
+    "pred_objects": 9,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0045.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0045_comparison.png"
+  },
+  {
+    "page": "1301982_vlm_response__page_0012",
+    "gt_objects": 11,
+    "pred_objects": 10,
+    "raw_output": "outputs/mineru_layout_evaluation/1301982_vlm_response__page_0012.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301982_vlm_response__page_0012_comparison.png"
+  },
+  {
+    "page": "1301719_vlm_response__page_0071",
+    "gt_objects": 11,
+    "pred_objects": 12,
+    "raw_output": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0071.txt",
+    "comparison": "outputs/mineru_layout_evaluation/1301719_vlm_response__page_0071_comparison.png"
+  }
+]

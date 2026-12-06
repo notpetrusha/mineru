@@ -1,5 +1,5 @@
 experiment:
-  name: exp004_lora_r32_vit_last4_epoches6
+  name: exp006_lora_r32_vit_last4_epoches6
   description: LoRA rank 32 with partial fine-tuning of the last 4 Vision Transformer blocks
 
 model:

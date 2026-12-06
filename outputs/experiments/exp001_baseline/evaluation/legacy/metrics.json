@@ -1,0 +1,120 @@
+{
+  "caption": {
+    "gt_count": 16,
+    "pred_count": 12,
+    "TP": 11,
+    "FP": 1,
+    "FN": 5,
+    "Precision": 0.9166666666666666,
+    "Recall": 0.6875,
+    "F1": 0.7857142857142857,
+    "Mean_IoU": 0.9044348373980639
+  },
+  "equation": {
+    "gt_count": 0,
+    "pred_count": 0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1": 0.0,
+    "Mean_IoU": 0.0
+  },
+  "list_item": {
+    "gt_count": 98,
+    "pred_count": 454,
+    "TP": 15,
+    "FP": 439,
+    "FN": 83,
+    "Precision": 0.03303964757709251,
+    "Recall": 0.15306122448979592,
+    "F1": 0.05434782608695652,
+    "Mean_IoU": 0.8783826388199747
+  },
+  "page_number": {
+    "gt_count": 19,
+    "pred_count": 103,
+    "TP": 18,
+    "FP": 85,
+    "FN": 1,
+    "Precision": 0.17475728155339806,
+    "Recall": 0.9473684210526315,
+    "F1": 0.29508196721311475,
+    "Mean_IoU": 0.7807755649932319
+  },
+  "image": {
+    "gt_count": 15,
+    "pred_count": 13,
+    "TP": 13,
+    "FP": 0,
+    "FN": 2,
+    "Precision": 1.0,
+    "Recall": 0.8666666666666667,
+    "F1": 0.9285714285714286,
+    "Mean_IoU": 0.920890355101778
+  },
+  "paragraph_title": {
+    "gt_count": 8,
+    "pred_count": 0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 8,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1": 0.0,
+    "Mean_IoU": 0.0
+  },
+  "table": {
+    "gt_count": 1,
+    "pred_count": 2,
+    "TP": 1,
+    "FP": 1,
+    "FN": 0,
+    "Precision": 0.5,
+    "Recall": 1.0,
+    "F1": 0.6666666666666666,
+    "Mean_IoU": 0.9764044101967068
+  },
+  "text": {
+    "gt_count": 71,
+    "pred_count": 137,
+    "TP": 35,
+    "FP": 102,
+    "FN": 36,
+    "Precision": 0.25547445255474455,
+    "Recall": 0.49295774647887325,
+    "F1": 0.33653846153846156,
+    "Mean_IoU": 0.9578741891137282
+  },
+  "title": {
+    "gt_count": 3,
+    "pred_count": 18,
+    "TP": 2,
+    "FP": 16,
+    "FN": 1,
+    "Precision": 0.1111111111111111,
+    "Recall": 0.6666666666666666,
+    "F1": 0.1904761904761905,
+    "Mean_IoU": 0.9321920760825595
+  },
+  "doc_title": {
+    "gt_count": 12,
+    "pred_count": 0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 12,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1": 0.0,
+    "Mean_IoU": 0.0
+  },
+  "micro_average": {
+    "TP": 95,
+    "FP": 644,
+    "FN": 148,
+    "Precision": 0.12855209742895804,
+    "Recall": 0.39094650205761317,
+    "F1": 0.1934826883910387
+  }
+}
