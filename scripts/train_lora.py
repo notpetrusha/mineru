@@ -23,87 +23,6 @@ def load_config(config_path):
         return yaml.safe_load(f)
 
 
-def find_vision_blocks(base_model):
-    """Locate the Vision Transformer ModuleList."""
-    candidates = []
-    for name, module in base_model.named_modules():
-        blocks = getattr(module, "blocks", None)
-        if "visual" in name.lower() and isinstance(blocks, torch.nn.ModuleList) and len(blocks):
-            candidates.append((name, blocks))
-    if not candidates:
-        raise RuntimeError("Could not locate Vision Transformer blocks under a module named 'visual'.")
-    candidates.sort(key=lambda item: (len(item[1]), item[0].count(".")), reverse=True)
-    return candidates[0]
-
-
-def configure_vision(base_model, last_n_blocks):
-    """Freeze the base model and unfreeze the last N visual transformer blocks."""
-    if last_n_blocks < 0:
-        raise ValueError("vision.unfreeze_last_n_blocks must be >= 0")
-    for p in base_model.parameters():
-        p.requires_grad = False
-    if last_n_blocks == 0:
-        return None, set()
-    module_name, blocks = find_vision_blocks(base_model)
-    if last_n_blocks > len(blocks):
-        raise ValueError(f"Requested {last_n_blocks} blocks, but {module_name} has {len(blocks)}.")
-    selected_ids = set()
-    for block in list(blocks)[-last_n_blocks:]:
-        for p in block.parameters():
-            p.requires_grad = True
-            selected_ids.add(id(p))
-    return module_name, selected_ids
-
-
-def save_vision_weights(model, vision_param_ids, folder):
-    if not vision_param_ids:
-        return
-    state = {
-        name: p.detach().cpu().contiguous()
-        for name, p in model.named_parameters()
-        if id(p) in vision_param_ids
-    }
-    if not state:
-        raise RuntimeError("No trainable Vision Transformer parameters found while saving.")
-    torch.save(state, folder / "vision_trainable.pt")
-
-
-def load_vision_weights(model, vision_param_ids, folder):
-    if not vision_param_ids:
-        return
-    path = folder / "vision_trainable.pt"
-    if not path.exists():
-        raise FileNotFoundError(f"Missing {path}; this checkpoint has no fine-tuned ViT weights.")
-    saved = torch.load(path, map_location="cpu", weights_only=True)
-    current = {
-        name: p for name, p in model.named_parameters()
-        if id(p) in vision_param_ids
-    }
-    if set(current) != set(saved):
-        raise RuntimeError(
-            "ViT checkpoint keys do not match the current model. "
-            f"Missing={sorted(set(current)-set(saved))[:5]}, "
-            f"unexpected={sorted(set(saved)-set(current))[:5]}"
-        )
-    with torch.no_grad():
-        for name, p in current.items():
-            p.copy_(saved[name].to(device=p.device, dtype=p.dtype))
-
-
-def save_artifacts(model, processor, folder, vision_param_ids):
-    folder.mkdir(parents=True, exist_ok=True)
-    model.save_pretrained(folder)
-    processor.save_pretrained(folder)
-    save_vision_weights(model, vision_param_ids, folder)
-
-
-def directory_has_result_files(folder):
-    return folder.exists() and any(
-        p.is_file() and p.name != "config.yaml"
-        for p in folder.rglob("*")
-    )
-
-
 def set_seed(seed):
     random.seed(seed)
     np.random.seed(seed)
@@ -194,19 +113,16 @@ def save_checkpoint(
     best_val_loss,
     total_steps,
     output_path,
-    vision_param_ids,
 ):
     output_path.mkdir(parents=True, exist_ok=True)
 
     model.save_pretrained(output_path)
-    save_vision_weights(model, vision_param_ids, output_path)
 
     state = {
         "epoch": epoch,
         "global_step": global_step,
         "best_val_loss": best_val_loss,
         "total_steps": total_steps,
-        "vision_enabled": bool(vision_param_ids),
         "optimizer": optimizer.state_dict(),
         "scheduler": scheduler.state_dict(),
         "python_rng_state": random.getstate(),
@@ -353,15 +269,21 @@ def main():
 
     device = torch.device("cuda:0")
 
-    # Check before creating subdirectories. Empty folders are safe to reuse.
-    if args.resume is None and directory_has_result_files(output_dir):
-        raise FileExistsError(
-            f"Experiment directory already contains result files: {output_dir}. "
-            "Use a new experiment name or --resume."
-        )
-
     output_dir.mkdir(parents=True, exist_ok=True)
     checkpoints_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.resume is None:
+        existing_files = [
+            p for p in output_dir.iterdir()
+            if p.name != "config.yaml"
+        ]
+
+        # if existing_files:
+        #     raise FileExistsError(
+        #         f"Experiment directory already contains files: "
+        #         f"{output_dir}\n"
+        #         "Use a new experiment name or --resume."
+        #     )
 
     shutil.copy2(
         config_path,
@@ -402,30 +324,22 @@ def main():
 
     base_model.config.use_cache = False
 
-    vision_cfg = config.get("vision", {})
-    vision_enabled = bool(vision_cfg.get("enabled", False))
-    last_n_blocks = int(vision_cfg.get("unfreeze_last_n_blocks", 0)) if vision_enabled else 0
-    vision_lr = float(vision_cfg.get("learning_rate", 1e-5))
-    vision_wd = float(vision_cfg.get("weight_decay", weight_decay))
-
-    vision_module_name, vision_param_ids = configure_vision(base_model, last_n_blocks)
-    if vision_param_ids:
-        print(
-            f"Vision Encoder: {vision_module_name}; "
-            f"unfrozen last {last_n_blocks} blocks; "
-            f"{len(vision_param_ids):,} trainable tensors"
-        )
-    else:
-        print("Vision Encoder: fully frozen")
-
     if args.resume:
         resume_path = Path(args.resume)
+
         if not resume_path.exists():
-            raise FileNotFoundError(f"Resume checkpoint not found: {resume_path}")
-        print(f"\\nResuming from: {resume_path}")
+            raise FileNotFoundError(
+                f"Resume checkpoint not found: {resume_path}"
+            )
+
+        print(f"\nResuming from: {resume_path}")
+
         model = PeftModel.from_pretrained(
-            base_model, resume_path, is_trainable=True
+            base_model,
+            resume_path,
+            is_trainable=True,
         )
+
     else:
         peft_config = LoraConfig(
             r=rank,
@@ -435,15 +349,11 @@ def main():
             bias="none",
             task_type="CAUSAL_LM",
         )
-        model = get_peft_model(base_model, peft_config)
 
-    # PEFT freezes the base model while attaching LoRA; re-enable selected ViT blocks.
-    for parameter in model.parameters():
-        if id(parameter) in vision_param_ids:
-            parameter.requires_grad = True
-
-    if args.resume:
-        load_vision_weights(model, vision_param_ids, resume_path)
+        model = get_peft_model(
+            base_model,
+            peft_config,
+        )
 
     model.print_trainable_parameters()
 
@@ -458,30 +368,17 @@ def main():
 
     model.train()
 
-    lora_parameters = [
-        p for name, p in model.named_parameters()
-        if p.requires_grad and "lora_" in name
+    trainable_parameters = [
+        param
+        for param in model.parameters()
+        if param.requires_grad
     ]
-    vision_parameters = [
-        p for p in model.parameters()
-        if p.requires_grad and id(p) in vision_param_ids
-    ]
-    if not lora_parameters:
-        raise RuntimeError("No trainable LoRA parameters were found.")
 
-    optimizer_groups = [{
-        "params": lora_parameters,
-        "lr": learning_rate,
-        "weight_decay": weight_decay,
-    }]
-    if vision_parameters:
-        optimizer_groups.append({
-            "params": vision_parameters,
-            "lr": vision_lr,
-            "weight_decay": vision_wd,
-        })
-    trainable_parameters = lora_parameters + vision_parameters
-    optimizer = torch.optim.AdamW(optimizer_groups)
+    optimizer = torch.optim.AdamW(
+        trainable_parameters,
+        lr=learning_rate,
+        weight_decay=weight_decay,
+    )
 
     steps_per_epoch = math.ceil(
         len(train_records) / grad_accumulation
@@ -524,9 +421,6 @@ def main():
                 "Resume using the original training configuration."
             )
 
-        if bool(state.get("vision_enabled", False)) != bool(vision_param_ids):
-            raise ValueError("Checkpoint and config disagree about Vision Encoder fine-tuning.")
-
         optimizer.load_state_dict(state["optimizer"])
         scheduler.load_state_dict(state["scheduler"])
 
@@ -559,10 +453,7 @@ def main():
     print(f"Effective batch size: {batch_size * grad_accumulation}")
     print(f"LoRA rank: {rank}")
     print(f"LoRA alpha: {alpha}")
-    print(f"LoRA learning rate: {learning_rate}")
-    if vision_parameters:
-        print(f"ViT learning rate: {vision_lr}")
-        print(f"ViT trainable tensors: {len(vision_param_ids):,}")
+    print(f"Learning rate: {learning_rate}")
     print(f"Weight decay: {weight_decay}")
     print(f"Total optimizer steps: {total_steps}")
     print(f"Warmup steps: {warmup_steps}")
@@ -713,7 +604,8 @@ def main():
                 f"{best_val_loss:.6f}"
             )
 
-            save_artifacts(model, processor, best_dir, vision_param_ids)
+            model.save_pretrained(best_dir)
+            processor.save_pretrained(best_dir)
 
         # Save checkpoint after every epoch.
         checkpoint_path = checkpoints_dir / f"epoch-{epoch}"
@@ -729,11 +621,11 @@ def main():
             best_val_loss,
             total_steps,
             checkpoint_path,
-            vision_param_ids,
         )
 
         # Save the latest adapter.
-        save_artifacts(model, processor, final_dir, vision_param_ids)
+        model.save_pretrained(final_dir)
+        processor.save_pretrained(final_dir)
 
         print("\nEpoch summary:")
         print(f"  Train loss: {train_loss:.6f}")
