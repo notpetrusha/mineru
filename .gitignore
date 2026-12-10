@@ -5,3 +5,6 @@ models
 final
 checkpoints
 *.pt
+tokenizer*
+processor*
+adapter
