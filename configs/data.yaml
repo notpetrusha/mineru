@@ -1,0 +1,16 @@
+path: .
+
+train: /home/user-14/mineru/data/splits/train.txt
+val:  /home/user-14/mineru/data/splits/val.txt
+
+names:
+  0: Caption
+  1: Formula
+  2: List-item
+  3: Page-footer
+  4: Picture
+  5: Section-header
+  6: Table
+  7: Text
+  8: Title
+  9: Titile-Page-Text
