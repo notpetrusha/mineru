@@ -1,5 +1,11 @@
 data
 *.png
+!confusion_matrix_normalized.png
+!confusion_matrix.png
+!F1_curve.png
+!P_curve.png
+!PR_curve.png
+!R_curve.png
 *.txt
 models
 final
