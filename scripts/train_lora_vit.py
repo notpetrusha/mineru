@@ -407,6 +407,7 @@ def main():
     last_n_blocks = int(vision_cfg.get("unfreeze_last_n_blocks", 0)) if vision_enabled else 0
     vision_lr = float(vision_cfg.get("learning_rate", 1e-5))
     vision_wd = float(vision_cfg.get("weight_decay", weight_decay))
+    vision_fp32 = bool(vision_cfg.get("fp32", False))
 
     vision_module_name, vision_param_ids = configure_vision(base_model, last_n_blocks)
     if vision_param_ids:
@@ -441,6 +442,9 @@ def main():
     for parameter in model.parameters():
         if id(parameter) in vision_param_ids:
             parameter.requires_grad = True
+            if vision_fp32:
+                # Master weights in fp32: bf16 rounds away small updates.
+                parameter.data = parameter.data.float()
 
     if args.resume:
         load_vision_weights(model, vision_param_ids, resume_path)
@@ -466,6 +470,7 @@ def main():
         p for p in model.parameters()
         if p.requires_grad and id(p) in vision_param_ids
     ]
+    print("ViT trainable dtypes:", {p.dtype for p in vision_parameters})
     if not lora_parameters:
         raise RuntimeError("No trainable LoRA parameters were found.")
 
