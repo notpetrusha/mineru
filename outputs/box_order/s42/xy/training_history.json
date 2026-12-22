@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.2099541459086935,
+    "val_loss": 0.7181608915277758,
+    "global_step": 74,
+    "learning_rate": 4.984429016920178e-05
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.4121842075343863,
+    "val_loss": 0.6958846975537297,
+    "global_step": 148,
+    "learning_rate": 4.8150044879293334e-05
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.3182704805269305,
+    "val_loss": 0.7048612460216592,
+    "global_step": 222,
+    "learning_rate": 4.4710449663374275e-05
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.28603868788578857,
+    "val_loss": 0.7138281881565933,
+    "global_step": 296,
+    "learning_rate": 3.978482571442339e-05
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.2673510257591285,
+    "val_loss": 0.760647960309397,
+    "global_step": 370,
+    "learning_rate": 3.374453029933509e-05
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.25435729407799773,
+    "val_loss": 0.8043965262977929,
+    "global_step": 444,
+    "learning_rate": 2.7044959043075814e-05
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.24410514191236238,
+    "val_loss": 0.8633182185191679,
+    "global_step": 518,
+    "learning_rate": 2.0191212314019956e-05
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.2353565281025818,
+    "val_loss": 0.9155129230917097,
+    "global_step": 592,
+    "learning_rate": 1.3700014222588255e-05
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.22838009747442184,
+    "val_loss": 0.9816756821389835,
+    "global_step": 666,
+    "learning_rate": 8.060755271808833e-06
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.22294562470696186,
+    "val_loss": 0.9950355020093733,
+    "global_step": 740,
+    "learning_rate": 3.698595768878363e-06
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.21938889699824624,
+    "val_loss": 1.0351796447831643,
+    "global_step": 814,
+    "learning_rate": 9.424117399723431e-07
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.2178621873205011,
+    "val_loss": 1.0447663838592838,
+    "global_step": 888,
+    "learning_rate": 0.0
+  }
+]
