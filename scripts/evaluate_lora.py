@@ -96,7 +96,72 @@ def select_diverse_records(records, limit):
     return selected
 
 
-def load_model(model_path, adapter_path):
+def load_vision_weights(model, checkpoint_path):
+    """
+    Restore the fine-tuned ViT parameters saved by train_lora.py.
+
+    The sidecar contains only the selected trainable vision parameters.
+    Parameter names are matched against the PEFT-wrapped model to ensure
+    that the exact trained weights are restored.
+    """
+    vision_path = checkpoint_path / "vision_trainable.pt"
+
+    if not vision_path.exists():
+        raise FileNotFoundError(
+            f"Vision checkpoint not found: {vision_path}. "
+            "The experiment config enables ViT fine-tuning, but this "
+            "checkpoint does not contain vision_trainable.pt. "
+            "Do not evaluate this checkpoint as if it were the trained model."
+        )
+
+    print(f"Loading fine-tuned ViT weights: {vision_path}")
+
+    saved_state = torch.load(
+        vision_path,
+        map_location="cpu",
+        weights_only=True,
+    )
+
+    current_parameters = dict(model.named_parameters())
+
+    missing = sorted(set(saved_state) - set(current_parameters))
+    if missing:
+        raise RuntimeError(
+            "Some ViT checkpoint parameters were not found in the loaded model. "
+            f"Missing keys: {missing[:10]}"
+        )
+
+    shape_mismatches = []
+    for name, saved_tensor in saved_state.items():
+        current_tensor = current_parameters[name]
+        if tuple(current_tensor.shape) != tuple(saved_tensor.shape):
+            shape_mismatches.append(
+                (name, tuple(saved_tensor.shape), tuple(current_tensor.shape))
+            )
+
+    if shape_mismatches:
+        raise RuntimeError(
+            "ViT checkpoint tensor shapes do not match the loaded model: "
+            f"{shape_mismatches[:5]}"
+        )
+
+    with torch.no_grad():
+        for name, saved_tensor in saved_state.items():
+            parameter = current_parameters[name]
+            parameter.copy_(
+                saved_tensor.to(
+                    device=parameter.device,
+                    dtype=parameter.dtype,
+                )
+            )
+
+    print(
+        f"Restored {len(saved_state)} fine-tuned ViT parameter tensors "
+        f"({sum(t.numel() for t in saved_state.values()):,} parameters)."
+    )
+
+
+def load_model(model_path, adapter_path, vision_enabled=False):
     print("Loading processor...")
 
     processor = AutoProcessor.from_pretrained(
@@ -119,6 +184,16 @@ def load_model(model_path, adapter_path):
         base_model,
         adapter_path,
     )
+
+    vision_path = adapter_path / "vision_trainable.pt"
+    if vision_enabled:
+        load_vision_weights(model, adapter_path)
+    elif vision_path.exists():
+        print(
+            "WARNING: vision_trainable.pt exists although vision.enabled is false. "
+            "Restoring the saved ViT weights because they are part of this checkpoint."
+        )
+        load_vision_weights(model, adapter_path)
 
     model.eval()
 
@@ -686,7 +761,14 @@ def main():
             f"Adapter not found: {adapter_path}"
         )
 
-    output_dir = experiment_dir / "evaluation"
+    # Keep evaluation artifacts separate for each checkpoint.
+    # This prevents evaluating "final" from overwriting the results of "best".
+    checkpoint_name = (
+        args.checkpoint
+        if args.checkpoint in ("best", "final")
+        else adapter_path.name
+    )
+    output_dir = experiment_dir / "evaluation" / checkpoint_name
 
     comparison_dir = output_dir / "comparison_images"
 
@@ -721,13 +803,21 @@ def main():
     print(f"Experiment: {experiment_name}")
     print(f"Model: {model_path}")
     print(f"Adapter: {adapter_path}")
+    print(f"Checkpoint label: {checkpoint_name}")
     print(f"Validation pages selected: {len(records)}")
     print(f"IoU threshold: {iou_threshold}")
     print(f"Output directory: {output_dir}")
 
+    vision_enabled = bool(
+        config.get("vision", {}).get("enabled", False)
+    )
+
+    print(f"Vision fine-tuning enabled: {vision_enabled}")
+
     model, processor = load_model(
         model_path,
         adapter_path,
+        vision_enabled=vision_enabled,
     )
 
     all_results = []
