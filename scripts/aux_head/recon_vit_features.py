@@ -12,7 +12,7 @@ from peft import LoraConfig, get_peft_model
 from PIL import Image
 from transformers import AutoProcessor, Qwen2VLForConditionalGeneration
 
-from train_lora_vit import (
+from scripts.train_lora import (
     configure_vision,
     find_vision_blocks,
     load_config,

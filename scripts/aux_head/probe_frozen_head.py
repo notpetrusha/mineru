@@ -16,7 +16,7 @@ import torch.nn.functional as F
 from torch import nn
 from transformers import AutoProcessor, Qwen2VLForConditionalGeneration
 
-from train_lora_vit import (
+from scripts.train_lora import (
     find_vision_blocks,
     load_config,
     load_records,
