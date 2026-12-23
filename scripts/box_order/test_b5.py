@@ -1,6 +1,10 @@
 import json
 import tempfile
 import unittest
+from unittest.mock import patch, call
+
+import yaml
+import run
 from pathlib import Path
 
 from orders import MODES, orders, target
@@ -39,11 +43,31 @@ class TestB5(unittest.TestCase):
                 (folder / "p.png").touch()
                 (folder / "annotations.jsonl").write_text(json.dumps(row))
             prepare(root, BASE, 42, data)
+            other = data / "s43"
+            prepare(other, BASE, 43, data, order_seed=42)
             for mode in MODES:
+                cfg = yaml.safe_load((other / "configs" / f"{mode}.yaml").read_text())
+                self.assertEqual(cfg["training"]["seed"], 43)
+                val, = records(Path(cfg["data"]["val"]))
+                train, = records(Path(cfg["data"]["train"]))
+                self.assertEqual(val["target"], train["target"])
+                self.assertEqual(val["objects"], objects)
+                self.assertEqual((other / val["image"]).resolve(), (data / "val/p.png").resolve())
+                if mode == "yx":
+                    self.assertEqual(val["target"], target(reversed(objects)))
                 r, = records(root / f"{mode}.jsonl")
+                self.assertEqual(r["target"], train["target"])
                 self.assertEqual(r["target"], target(r["objects"]))
                 self.assertCountEqual(r["objects"], objects)
                 self.assertTrue((root / r["image"]).is_file())
+            argv = ["run.py", "run", "--root", str(other), "--modes", "xy"]
+            with patch("sys.argv", argv), patch.object(run, "launch") as launch:
+                run.main()
+                self.assertEqual(launch.call_args_list, [
+                    call(other, "xy", "train", None, None),
+                    call(other, "xy", "evaluate", "best", None),
+                    call(other, "xy", "evaluate", "final", None),
+                ])
             path = root / "xy/evaluation/best/predictions.json"
             path.parent.mkdir(parents=True)
             path.write_text(json.dumps([dict(page="p", predictions=objects)]))

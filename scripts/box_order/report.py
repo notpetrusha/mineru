@@ -52,6 +52,9 @@ def report(root, val, checkpoint):
     diff = manifest["different_pages"]["reading/xy"]
     lines[1:1] = ["", f"Seed {manifest['seed']}, train {n}, val {len(val)}. "
                   f"Reading и XY различаются на {diff}/{n} страниц ({diff/n:.1%})."]
+    if manifest.get("validation_order") == "matched":
+        lines[3:3] = [f"Seed перестановок {manifest['order_seed']}. "
+                      "Для best минимизируется CE на val с порядком соответствующего train.", ""]
     for mode in MODES:
         folder = root / mode / "evaluation" / checkpoint
         path = folder / "predictions.json"

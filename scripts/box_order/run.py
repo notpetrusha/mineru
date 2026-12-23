@@ -29,18 +29,36 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def prepare(root, base, seed, data):
+def permutations_for(rows, order_seed):
+    result = []
+    for row in rows:
+        if target(row["objects"]) != row["target"]:
+            raise ValueError(f"Unexpected serialization in {row['image']}")
+        result.append(orders(row, order_seed))
+    return result
+
+
+def write_split(path, source, rows, permutations, mode, *, preserve_gt=False):
+    with path.open("w") as out:
+        for row, perm in zip(rows, permutations):
+            objects = [row["objects"][i] for i in perm[mode]]
+            image = os.path.relpath(source.parent / row["image"], path.parent)
+            # Keep GT in its original order for identical detection matching on val.
+            record = dict(row, image=image, target=target(objects))
+            if not preserve_gt:
+                record["objects"] = objects
+            out.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+
+def prepare(root, base, seed, data, order_seed=42):
     cfg = yaml.safe_load(base.read_text())
     if data:
         cfg["data"] = {s: str(data / s / "annotations.jsonl") for s in ("train", "val")}
     train, val = (Path(cfg["data"][s]) for s in ("train", "val"))
     rows = records(train)
     validation = records(val)
-    permutations = []
-    for row in rows:
-        if target(row["objects"]) != row["target"]:
-            raise ValueError(f"Unexpected serialization in {row['image']}")
-        permutations.append(orders(row, seed))
+    permutations = permutations_for(rows, order_seed)
+    val_permutations = permutations_for(validation, order_seed)
     if len({Path(r["image"]).stem for r in validation}) != len(validation):
         raise ValueError("Duplicate validation page IDs")
     for path, split in [(train, rows), (val, validation)]:
@@ -57,20 +75,20 @@ def prepare(root, base, seed, data):
     files = [val]
     for mode in MODES:
         dataset = root / f"{mode}.jsonl"
-        with dataset.open("w") as out:
-            for row, perm in zip(rows, permutations):
-                objects = [row["objects"][i] for i in perm[mode]]
-                image = os.path.relpath(train.parent / row["image"], dataset.parent)
-                out.write(json.dumps(dict(row, image=image, objects=objects,
-                                          target=target(objects)), ensure_ascii=False) + "\n")
+        val_dataset = root / f"{mode}.val.jsonl"
+        write_split(dataset, train, rows, permutations, mode)
+        write_split(val_dataset, val, validation, val_permutations, mode, preserve_gt=True)
+        cfg["data"]["val"] = str(val_dataset)
         cfg["experiment"] = dict(name=mode, description=f"B5 {mode}, seed {seed}")
+        cfg["box_order"] = dict(mode=mode, order_seed=order_seed, validation_order=mode)
         cfg["data"]["train"] = str(dataset)
         config = root / "configs" / f"{mode}.yaml"
         config.write_text(yaml.safe_dump(cfg, sort_keys=False))
-        files.extend([dataset, config])
+        files.extend([dataset, val_dataset, config])
     differences = {f"{a}/{b}": sum(p[a] != p[b] for p in permutations)
                    for a, b in combinations(MODES, 2)}
     manifest = dict(base=str(base), base_sha256=digest(base), seed=seed,
+                    order_seed=order_seed, validation_order="matched",
                     train=str(train), train_sha256=digest(train), val=str(val),
                     train_pages=len(rows), val_pages=len(validation),
                     different_pages=differences, examples=permutations[:3],
@@ -118,19 +136,23 @@ def main():
     parser.add_argument("--root", type=Path, default=Path("outputs/box_order/s42"))
     parser.add_argument("--base", type=Path, default=BASE)
     parser.add_argument("--data", type=Path)
-    parser.add_argument("--seed", type=int)
+    parser.add_argument("--training-seed", "--seed", dest="seed", type=int)
+    parser.add_argument("--order-seed", type=int)
     parser.add_argument("--modes", nargs="+", choices=MODES, default=MODES)
-    parser.add_argument("--checkpoint", choices=["best", "final"], default="best")
+    parser.add_argument("--checkpoint", choices=["best", "final", "both"])
     parser.add_argument("--resume")
     args = parser.parse_args()
     root = args.root
     if args.stage == "prepare":
-        return prepare(root, args.base, 42 if args.seed is None else args.seed, args.data)
-    if args.seed is not None or args.data or args.base != BASE:
-        parser.error("--seed, --data and --base apply only to prepare")
+        return prepare(root, args.base, 42 if args.seed is None else args.seed, args.data,
+                       42 if args.order_seed is None else args.order_seed)
+    if any(x is not None for x in (args.seed, args.order_seed, args.data)) or args.base != BASE:
+        parser.error("Seed, data and base options apply only to prepare")
     if args.resume and (args.stage != "train" or len(args.modes) != 1):
         parser.error("--resume requires train with one mode")
     manifest = json.loads((root / "manifest.json").read_text())
+    selection = args.checkpoint or ("both" if args.stage in ("run", "evaluate") else "best")
+    checkpoints = ("best", "final") if selection == "both" else (selection,)
     for name, expected in manifest["sha256"].items():
         if digest(Path(name)) != expected:
             raise ValueError(f"Changed input: {name}")
@@ -139,10 +161,13 @@ def main():
             if args.stage in ("train", "run"):
                 launch(root, mode, "train", args.checkpoint, args.resume)
             if args.stage in ("evaluate", "run"):
-                launch(root, mode, "evaluate", args.checkpoint, None)
-                report(root, records(Path(manifest["val"])), args.checkpoint)
+                for checkpoint in checkpoints:
+                    launch(root, mode, "evaluate", checkpoint, None)
+                    report(root, records(Path(manifest["val"])), checkpoint)
     else:
-        report(root, records(Path(manifest["val"])), args.checkpoint)
+        for checkpoint in checkpoints:
+            report(root, records(Path(manifest["val"])), checkpoint)
+
 
 
 if __name__ == "__main__":
