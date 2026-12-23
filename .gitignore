@@ -8,10 +8,13 @@ data
 !R_curve.png
 *.txt
 models
-final
 checkpoints
 *.pt
 tokenizer*
 processor*
 adapter
 __pycache__/
+adapter_model.safetensors
+page_results.json
+predictions.json
+*.log
