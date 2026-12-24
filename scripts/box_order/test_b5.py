@@ -31,6 +31,39 @@ class TestB5(unittest.TestCase):
         stats = score([obj(0, 0), obj(30, 0)], [obj(2, 0)]*2)
         self.assertEqual((stats["tp"], stats["duplicates"], stats["tp75"]), (1, 1, 0))
 
+    def test_isolated_test_evaluation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "s43"
+            (root / "configs").mkdir(parents=True)
+            cfg = root / "configs/xy.yaml"
+            cfg.write_text(yaml.safe_dump(dict(output=dict(root=str(root)),
+                                               experiment=dict(name="xy"))))
+            manifest = dict(seed=43, train_pages=1, different_pages={"reading/xy": 0},
+                            sha256={str(cfg): run.digest(cfg), "missing_train": "unused"})
+            (root / "manifest.json").write_text(json.dumps(manifest))
+            data = Path(tmp) / "test.jsonl"
+            objects = [obj(0, 0)]
+            data.write_text(json.dumps(dict(image="p.png", objects=objects)))
+            (data.parent / "p.png").touch()
+            (root / "report_final.md").write_text("validation")
+            folder = root / "test/xy/evaluation/final"
+            folder.mkdir(parents=True)
+            (folder / "predictions.json").write_text(json.dumps([
+                dict(page="p", predictions=objects)]))
+            argv = ["run.py", "evaluate", "--root", str(root), "--modes", "xy",
+                    "--split", "test", "--test-data", str(data)]
+            with patch("sys.argv", argv), patch.object(run, "launch") as launch:
+                run.main()
+                launch.assert_called_once_with(root, "xy", "evaluate", "final", None,
+                                               test_data=data)
+            self.assertEqual((root / "report_final.md").read_text(), "validation")
+            self.assertTrue((folder / "b5_pages.json").exists())
+            summary = json.loads((root / "test/summary_final.json").read_text())
+            self.assertEqual(summary["xy"]["all"]["f1_75"], 1)
+            data.write_text(data.read_text() + " ")
+            with patch("sys.argv", argv), self.assertRaises(ValueError):
+                run.main()
+
     def test_pipeline(self):
         with tempfile.TemporaryDirectory() as tmp:
             data = Path(tmp)

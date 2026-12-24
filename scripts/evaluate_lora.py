@@ -716,6 +716,7 @@ def main():
         help="Number of validation pages; 0 means all",
     )
 
+    parser.add_argument("--test-data", type=Path, help="Test JSONL, with isolated output under test/")
     args = parser.parse_args()
 
     config_path = Path(args.config)
@@ -724,7 +725,7 @@ def main():
     experiment_name = config["experiment"]["name"]
 
     model_path = Path(config["model"]["path"])
-    data_path = Path(config["data"]["val"])
+    data_path = args.test_data or Path(config["data"]["val"])
 
     image_size = config["evaluation"]["image_size"]
     iou_threshold = config["evaluation"]["iou_threshold"]
@@ -768,7 +769,10 @@ def main():
         if args.checkpoint in ("best", "final")
         else adapter_path.name
     )
-    output_dir = experiment_dir / "evaluation" / checkpoint_name
+    result_dir = experiment_dir
+    if args.test_data:
+        result_dir = experiment_dir.parent / "test" / experiment_name
+    output_dir = result_dir / "evaluation" / checkpoint_name
 
     comparison_dir = output_dir / "comparison_images"
 
@@ -787,6 +791,11 @@ def main():
         output_dir / "config.yaml",
     )
 
+    if args.test_data:
+        config["data"]["test"] = str(data_path)
+        config["evaluation"].update(split="test", limit=limit)
+        (output_dir / "config.yaml").write_text(yaml.safe_dump(config, sort_keys=False))
+
     data_dir = data_path.parent
 
     records = load_records(data_path)
@@ -804,7 +813,7 @@ def main():
     print(f"Model: {model_path}")
     print(f"Adapter: {adapter_path}")
     print(f"Checkpoint label: {checkpoint_name}")
-    print(f"Validation pages selected: {len(records)}")
+    print(f"Selected {data_path}: {len(records)} pages")
     print(f"IoU threshold: {iou_threshold}")
     print(f"Output directory: {output_dir}")
 

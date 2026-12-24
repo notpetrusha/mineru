@@ -97,21 +97,26 @@ def prepare(root, base, seed, data, order_seed=42):
     print(root, len(rows), "train pages", differences)
 
 
-def launch(root, mode, stage, checkpoint, resume):
+def launch(root, mode, stage, checkpoint, resume, *, test_data=None):
     script = Path(f"scripts/{stage}_lora.py")
     cmd = [sys.executable, "-u", str(script), "--config", str(root / "configs" / f"{mode}.yaml")]
     if stage == "evaluate":
         cmd.extend(["--checkpoint", checkpoint, "--limit", "0"])
     elif resume:
         cmd.extend(["--resume", resume])
-    log = root / "logs" / f"{mode}_{stage}_{time.time_ns()}.log"
+    output = root
+    if test_data:
+        cmd.extend(["--test-data", str(test_data)])
+        output = root / "test"
+    (output / "logs").mkdir(parents=True, exist_ok=True)
+    log = output / "logs" / f"{mode}_{stage}_{time.time_ns()}.log"
     start = time.monotonic()
 
     def event(status):
         info = dict(time=datetime.now(timezone.utc).isoformat(), mode=mode, stage=stage,
                     status=status, command=cmd, script_sha256=digest(script), log=str(log),
                     seconds=round(time.monotonic()-start, 2))
-        with (root / "events.jsonl").open("a") as out:
+        with (output / "events.jsonl").open("a") as out:
             out.write(json.dumps(info) + "\n")
 
     event("started")
@@ -130,6 +135,42 @@ def launch(root, mode, stage, checkpoint, resume):
     event("done")
 
 
+def test_split(root, manifest, path, modes, checkpoints, *, report_only):
+    pages = records(path)
+    if len({Path(r["image"]).stem for r in pages}) != len(pages):
+        raise ValueError("Duplicate test page IDs")
+    output = root / "test"
+    metadata = output / "dataset.json"
+    info = dict(annotations=str(path), sha256=digest(path), pages=len(pages),
+                boxes=sum(len(r["objects"]) for r in pages))
+    if metadata.exists() and json.loads(metadata.read_text())["sha256"] != info["sha256"]:
+        raise ValueError(f"Different test annotations already registered in {output}")
+    if not report_only:
+        for page in pages:
+            image = path.parent / page["image"]
+            if not image.is_file():
+                raise FileNotFoundError(image)
+        for mode in modes:
+            config = root / "configs" / f"{mode}.yaml"
+            cfg = yaml.safe_load(config.read_text())
+            if (Path(cfg["output"]["root"]).resolve() != root.resolve()
+                    or cfg["experiment"]["name"] != mode
+                    or digest(config) != manifest["sha256"][str(config)]):
+                raise ValueError(f"Unexpected experiment config: {config}")
+    elif not metadata.exists():
+        raise FileNotFoundError(metadata)
+    output.mkdir(exist_ok=True)
+    if not metadata.exists():
+        metadata.write_text(json.dumps(info, indent=2))
+    for checkpoint in checkpoints:
+        if not report_only:
+            for mode in modes:
+                launch(root, mode, "evaluate", checkpoint, None, test_data=path)
+                report(root, pages, checkpoint, split="test")
+        else:
+            report(root, pages, checkpoint, split="test")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("stage", choices=["prepare", "train", "evaluate", "report", "run"])
@@ -140,9 +181,15 @@ def main():
     parser.add_argument("--order-seed", type=int)
     parser.add_argument("--modes", nargs="+", choices=MODES, default=MODES)
     parser.add_argument("--checkpoint", choices=["best", "final", "both"])
+    parser.add_argument("--split", choices=["val", "test"], default="val")
+    parser.add_argument("--test-data", type=Path)
     parser.add_argument("--resume")
     args = parser.parse_args()
     root = args.root
+    if args.test_data and args.split != "test":
+        parser.error("--test-data requires --split test")
+    if args.split == "test" and args.stage not in ("evaluate", "report"):
+        parser.error("Use --split test only with evaluate or report")
     if args.stage == "prepare":
         return prepare(root, args.base, 42 if args.seed is None else args.seed, args.data,
                        42 if args.order_seed is None else args.order_seed)
@@ -152,7 +199,13 @@ def main():
         parser.error("--resume requires train with one mode")
     manifest = json.loads((root / "manifest.json").read_text())
     selection = args.checkpoint or ("both" if args.stage in ("run", "evaluate") else "best")
+    if args.split == "test" and not args.checkpoint:
+        selection = "final"
     checkpoints = ("best", "final") if selection == "both" else (selection,)
+    if args.split == "test":
+        path = args.test_data or Path("data/processed/mineru_layout/test/annotations.jsonl")
+        return test_split(root, manifest, path, args.modes, checkpoints,
+                          report_only=args.stage == "report")
     for name, expected in manifest["sha256"].items():
         if digest(Path(name)) != expected:
             raise ValueError(f"Changed input: {name}")

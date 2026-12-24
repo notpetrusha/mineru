@@ -39,30 +39,31 @@ def aggregate(rows):
                 share75=totals["tp75"]/tp if tp else None)
 
 
-def report(root, val, checkpoint):
+def report(root, val, checkpoint, *, split="val"):
+    output = root / "test" if split == "test" else root
     truth = {Path(r["image"]).stem: r["objects"] for r in val}
     if len(truth) != len(val):
-        raise ValueError("Duplicate validation page IDs")
+        raise ValueError("Duplicate page IDs")
     summary = {}
-    lines = [f"# Б5 · {root.name} · {checkpoint}", "",
+    lines = [f"# Б5 · {root.name} · {split} · {checkpoint}", "",
              "|Порядок|Срез|Стр.|GT|Pred|F1@50|F1@75|FN|FP|Дубли|IoU TP|≥75 среди TP|",
              "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     manifest = json.loads((root / "manifest.json").read_text())
     n = manifest["train_pages"]
     diff = manifest["different_pages"]["reading/xy"]
-    lines[1:1] = ["", f"Seed {manifest['seed']}, train {n}, val {len(val)}. "
+    lines[1:1] = ["", f"Seed {manifest['seed']}, train {n}, {split} {len(val)}. "
                   f"Reading и XY различаются на {diff}/{n} страниц ({diff/n:.1%})."]
     if manifest.get("validation_order") == "matched":
         lines[3:3] = [f"Seed перестановок {manifest['order_seed']}. "
                       "Для best минимизируется CE на val с порядком соответствующего train.", ""]
     for mode in MODES:
-        folder = root / mode / "evaluation" / checkpoint
+        folder = output / mode / "evaluation" / checkpoint
         path = folder / "predictions.json"
         if not path.exists():
             continue
         data = json.loads(path.read_text())
         if len(data) != len(truth) or {d["page"] for d in data} != set(truth):
-            raise ValueError(f"Incomplete or mismatched validation pages in {path}")
+            raise ValueError(f"Incomplete or mismatched pages in {path}")
         rows = []
         for d in data:
             gt = truth[d["page"]]
@@ -94,5 +95,5 @@ def report(root, val, checkpoint):
     lines += ["", "Нет результатов для " + ", ".join(missing) if missing else "Все пять режимов оценены.",
               "", "Дубли входят в FP. IoU и доля ≥75 рассчитаны на TP@0.50.",
               "Сложность определена эвристически. Один сид даёт предварительный результат."]
-    (root / f"summary_{checkpoint}.json").write_text(json.dumps(summary, indent=2))
-    (root / f"report_{checkpoint}.md").write_text("\n".join(lines) + "\n")
+    (output / f"summary_{checkpoint}.json").write_text(json.dumps(summary, indent=2))
+    (output / f"report_{checkpoint}.md").write_text("\n".join(lines) + "\n")
