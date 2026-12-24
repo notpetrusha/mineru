@@ -101,7 +101,7 @@ def make_target(objects):
     return "".join(records)
 
 
-def select_pages(paths, limit):
+def select_pages(paths, limit, labels_dir=None):
     """Greedy selection to cover as many classes as possible."""
     if limit <= 0 or limit >= len(paths):
         return paths
@@ -110,6 +110,8 @@ def select_pages(paths, limit):
 
     for image_path in paths:
         label_path = image_path.with_suffix(".txt")
+        if labels_dir is not None:
+            label_path = labels_dir / label_path.name
         objects = read_annotations(label_path)
         classes = {obj["class_id"] for obj in objects}
         candidates.append((image_path, classes, len(objects)))
@@ -135,7 +137,7 @@ def select_pages(paths, limit):
     return selected
 
 
-def process_split(split_name, limit):
+def process_split(split_name, limit, labels_dir=None):
     split_file = SPLITS_DIR / f"{split_name}.txt"
 
     paths = [
@@ -147,7 +149,7 @@ def process_split(split_name, limit):
     # Split paths are relative to the project root.
     paths = [path if path.is_absolute() else PROJECT_ROOT / path for path in paths]
 
-    selected_paths = select_pages(paths, limit)
+    selected_paths = select_pages(paths, limit, labels_dir)
 
     split_output = OUTPUT_DIR / split_name
     images_dir = split_output / "images"
@@ -163,6 +165,8 @@ def process_split(split_name, limit):
     with jsonl_path.open("w", encoding="utf-8") as jsonl:
         for image_path in selected_paths:
             label_path = image_path.with_suffix(".txt")
+            if labels_dir is not None:
+                label_path = labels_dir / label_path.name
 
             with Image.open(image_path) as source:
                 original_width, original_height = source.size
