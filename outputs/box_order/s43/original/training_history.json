@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.3686432761560516,
+    "val_loss": 0.5916249135962123,
+    "global_step": 74,
+    "learning_rate": 4.984429016920178e-05
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.5427255734007249,
+    "val_loss": 0.42745935048313616,
+    "global_step": 148,
+    "learning_rate": 4.8150044879293334e-05
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.4151311110885444,
+    "val_loss": 0.3810949021566737,
+    "global_step": 222,
+    "learning_rate": 4.4710449663374275e-05
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.372222486252328,
+    "val_loss": 0.36544866857864017,
+    "global_step": 296,
+    "learning_rate": 3.978482571442339e-05
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.34899955779789393,
+    "val_loss": 0.359985351840803,
+    "global_step": 370,
+    "learning_rate": 3.374453029933509e-05
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.33173169899762767,
+    "val_loss": 0.35684601226087903,
+    "global_step": 444,
+    "learning_rate": 2.7044959043075814e-05
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.3175382700063607,
+    "val_loss": 0.3571810367681242,
+    "global_step": 518,
+    "learning_rate": 2.0191212314019956e-05
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.30575844140759284,
+    "val_loss": 0.35681716981401285,
+    "global_step": 592,
+    "learning_rate": 1.3700014222588255e-05
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.2967478732250941,
+    "val_loss": 0.3614031056348214,
+    "global_step": 666,
+    "learning_rate": 8.060755271808833e-06
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.2902486610394504,
+    "val_loss": 0.36606507685405754,
+    "global_step": 740,
+    "learning_rate": 3.698595768878363e-06
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.28635609830141934,
+    "val_loss": 0.36768344557198235,
+    "global_step": 814,
+    "learning_rate": 9.424117399723431e-07
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.2847858415714032,
+    "val_loss": 0.3685609336608428,
+    "global_step": 888,
+    "learning_rate": 0.0
+  }
+]
