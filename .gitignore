@@ -19,3 +19,4 @@ page_results.json
 predictions.json
 *.log
 *.jsonl
+*.zip

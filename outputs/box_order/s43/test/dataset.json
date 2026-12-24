@@ -1,0 +1,6 @@
+{
+  "annotations": "data/processed/mineru_layout/test/annotations.jsonl",
+  "sha256": "4be1365426e3bd5ec82b83a7a2cf2aea081ff7e8a6ee1c80fd3201e12487d6f6",
+  "pages": 100,
+  "boxes": 907
+}

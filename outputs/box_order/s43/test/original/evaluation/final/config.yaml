@@ -1,0 +1,49 @@
+experiment:
+  name: original
+  description: B5 original, seed 43
+vision:
+  enabled: true
+  fp32: true
+  unfreeze_last_n_blocks: 4
+  learning_rate: 1.0e-05
+  weight_decay: 0.01
+model:
+  path: models/MinerU2.5-Pro-2605-1.2B
+data:
+  train: outputs/box_order/s43/original.jsonl
+  val: outputs/box_order/s43/original.val.jsonl
+  test: data/processed/mineru_layout/test/annotations.jsonl
+training:
+  seed: 43
+  epochs: 12
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 5.0e-05
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  bf16: true
+lora:
+  rank: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+evaluation:
+  iou_threshold: 0.5
+  image_size: 1036
+  limit: 0
+  split: test
+output:
+  root: outputs/box_order/s43
+box_order:
+  mode: original
+  order_seed: 42
+  validation_order: original
