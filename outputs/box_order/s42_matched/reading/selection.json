@@ -1,0 +1,6 @@
+{
+  "source": "outputs/box_order/s42/reading/checkpoints/epoch-6",
+  "epoch": 6,
+  "val_loss": 0.26428022083717784,
+  "reused_original_loss": false
+}

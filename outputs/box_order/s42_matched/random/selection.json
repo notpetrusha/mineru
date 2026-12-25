@@ -1,0 +1,6 @@
+{
+  "source": "outputs/box_order/s42/random/checkpoints/epoch-7",
+  "epoch": 7,
+  "val_loss": 0.36443523053443727,
+  "reused_original_loss": false
+}
