@@ -9,7 +9,16 @@ from collections import Counter
 from itertools import combinations_with_replacement
 from pathlib import Path
 
-PAIRS = (("original", "yx"), ("original", "reading"), ("original", "xy"), ("yx", "xy"))
+PAIRS = (
+    ("original", "yx"),
+    ("original", "reading"),
+    ("original", "xy"),
+    ("yx", "xy"),
+    ("random", "yx"),
+    ("random", "reading"),
+    ("random", "xy"),
+    ("reading", "xy"),
+)
 SEEDS = (42, 43, 44)
 LOG = logging.getLogger("box_order.bootstrap")
 
