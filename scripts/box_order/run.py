@@ -173,7 +173,7 @@ def test_split(root, manifest, path, modes, checkpoints, *, report_only):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=["prepare", "train", "evaluate", "report", "run"])
+    parser.add_argument("stage", choices=["prepare", "revalidate", "train", "evaluate", "report", "run"])
     parser.add_argument("--root", type=Path, default=Path("outputs/box_order/s42"))
     parser.add_argument("--base", type=Path, default=BASE)
     parser.add_argument("--data", type=Path)
@@ -183,9 +183,14 @@ def main():
     parser.add_argument("--checkpoint", choices=["best", "final", "both"])
     parser.add_argument("--split", choices=["val", "test"], default="val")
     parser.add_argument("--test-data", type=Path)
+    parser.add_argument("--source", type=Path, help="Original series for revalidate")
     parser.add_argument("--resume")
     args = parser.parse_args()
     root = args.root
+    if (args.stage == "revalidate") != (args.source is not None):
+        parser.error("--source is required only for revalidate")
+    if args.stage == "revalidate" and args.checkpoint not in (None, "best"):
+        parser.error("revalidate selects best only")
     if args.test_data and args.split != "test":
         parser.error("--test-data requires --split test")
     if args.split == "test" and args.stage not in ("evaluate", "report"):
@@ -209,6 +214,15 @@ def main():
     for name, expected in manifest["sha256"].items():
         if digest(Path(name)) != expected:
             raise ValueError(f"Changed input: {name}")
+    if args.stage == "revalidate":
+        from revalidate import plan, select
+
+        plans = {m: plan(args.source, root, m) for m in args.modes}
+        for mode, inputs in plans.items():
+            select(root, mode, *inputs)
+            launch(root, mode, "evaluate", "best", None)
+            report(root, records(Path(manifest["val"])), "best")
+        return
     if args.stage != "report":
         for mode in args.modes:
             if args.stage in ("train", "run"):
