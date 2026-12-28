@@ -1,0 +1,40 @@
+{
+  "box_starts": 1012,
+  "matched": {
+    "text": 503,
+    "title": 49,
+    "table": 38,
+    "page_number": 95,
+    "table_caption": 34,
+    "equation": 32,
+    "image": 75,
+    "image_caption": 50,
+    "list": 35,
+    "equation_block": 4,
+    "footer": 4,
+    "image_block": 13,
+    "ref_text": 69,
+    "image_footnote": 5,
+    "code": 6
+  },
+  "kept": {
+    "text": 503,
+    "title": 49,
+    "table": 38,
+    "page_number": 95,
+    "table_caption": 34,
+    "equation": 32,
+    "image": 75,
+    "image_caption": 50
+  },
+  "dropped_by_class_or_geometry": {
+    "list": 35,
+    "equation_block": 4,
+    "footer": 4,
+    "image_block": 13,
+    "ref_text": 69,
+    "image_footnote": 5,
+    "code": 6
+  },
+  "unmatched": 0
+}
