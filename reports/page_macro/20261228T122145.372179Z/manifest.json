@@ -1,0 +1,8 @@
+{
+  "root": "/home/user-14/mineru/outputs",
+  "runs": 82,
+  "skipped": {
+    "experiments/exp001_baseline/evaluation/legacy": "page_results.json: 'metrics'"
+  },
+  "assumed_page_results_iou_threshold": 0.5
+}
