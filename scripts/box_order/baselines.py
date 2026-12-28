@@ -1,5 +1,6 @@
 """Evaluate unadapted MinerU or fine-tuned DocLayout-YOLO against B5 ground truth."""
 import argparse
+from collections import Counter
 import hashlib
 import json
 import statistics
@@ -127,7 +128,47 @@ def summarize(pages, predictions, folder):
     return summary
 
 
-def comparison(output):
+def reparse(output, annotations):
+    """Reuse the original raw answers, keeping old metrics for comparison."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from layout_parser import LAYOUT_PATTERN, parse_prediction
+
+    root = output / "mineru_reparsed"
+    jobs = {}
+    for split, path in annotations.items():
+        pages, sha = dataset(path, split)
+        source = output / "mineru" / split
+        protocol = json.loads((source / "protocol.json").read_text())
+        if protocol["annotations_sha256"] != sha or protocol["split"] != split:
+            raise ValueError(f"Annotation mismatch: {source}")
+        raw = {p.stem: p for p in source.glob("*.txt")}
+        if raw.keys() != pages.keys():
+            raise ValueError(f"{source}: expected {len(pages)} raw answers, "
+                             f"missing={len(pages.keys()-raw.keys())}, extra={len(raw.keys()-pages.keys())}")
+        jobs[split] = pages, raw, protocol
+    for split, (pages, raw, protocol) in jobs.items():
+        folder = root / split
+        folder.mkdir(parents=True, exist_ok=True)
+        predictions = {}
+        matched, kept = Counter(), Counter()
+        starts = 0
+        for page in pages:
+            text = raw[page].read_text()
+            starts += text.count("<|box_start|>")
+            matched.update(m.group(5).lower() for m in LAYOUT_PATTERN.finditer(text))
+            predictions[page] = parse_prediction(text)
+            kept.update(obj["raw_category"] for obj in predictions[page])
+        audit = dict(box_starts=starts, matched=matched, kept=kept,
+                     dropped_by_class_or_geometry=matched-kept,
+                     unmatched=starts-sum(matched.values()))
+        print(split, audit)
+        save(folder / "audit.json", audit)
+        save(folder / "protocol.json", dict(protocol, parser="independent_boxes"))
+        summarize(pages, predictions, folder)
+    comparison(output, reparsed=True)
+
+
+def comparison(output, reparsed=False):
     lines = ["# Сравнение моделей с Б5", "",
              "Для Б5 приведены средние по сидам 42–44 на эпохе 12. "
              "Базовые модели оценены однократно. FN, FP и дубли рассчитаны при IoU ≥ 0.50."]
@@ -136,7 +177,7 @@ def comparison(output):
                   "|Модель|F1@50, %|F1@75, %|FN|FP|Дубли|IoU TP|",
                   "|---|---:|---:|---:|---:|---:|---:|"]
         results = {}
-        for name in ("mineru", "yolo"):
+        for name in ("mineru_reparsed" if reparsed else "mineru", "yolo"):
             path = output / name / split / "summary.json"
             if path.exists():
                 results[name] = [json.loads(path.read_text())["all"]]
@@ -155,18 +196,20 @@ def comparison(output):
                 values = [r[key] for r in runs if r[key] is not None]
                 cells.append(f"{statistics.mean(values)*scale:.{precision}f}" if values else "—")
             lines.append("|" + "|".join([name, *cells]) + "|")
-    (output / "comparison.md").write_text("\n".join(lines) + "\n")
+    (output / ("comparison_reparsed.md" if reparsed else "comparison.md")).write_text("\n".join(lines) + "\n")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("model", choices=["mineru", "yolo"])
+    parser.add_argument("model", choices=["mineru", "yolo", "reparse"])
     parser.add_argument("--weights", type=Path)
     parser.add_argument("--device", default="0", help="YOLO device")
     parser.add_argument("--val", type=Path, default=Path("data/mineru_layout/val/annotations.jsonl"))
     parser.add_argument("--test", type=Path, default=Path("data/processed/mineru_layout/test/annotations.jsonl"))
     parser.add_argument("--output", type=Path, default=OUTPUT)
     args = parser.parse_args()
+    if args.model == "reparse":
+        return reparse(args.output, {"val": args.val, "test": args.test})
     yolo = args.model == "yolo"
     if yolo and not args.weights:
         parser.error("Pass --weights pointing to the fine-tuned YOLO best.pt")
