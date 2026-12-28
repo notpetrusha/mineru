@@ -164,3 +164,34 @@ python scripts/box_order/bootstrap.py --checkpoint best --matched
 
 Результаты сохраняются в s42_matched/test/report_best.md и outputs/box_order/bootstrap_best_matched.md.
 Для основного сравнения final по-прежнему используется исходная серия s42.
+
+## Базовая MinerU и дообученная DocLayout-YOLO
+
+Запустите из корня проекта в соответствующих окружениях. Каждая команда оценивает
+сначала val, затем test. Для YOLO укажите путь именно к дообученным весам с десятью классами.
+В сохранённом args.yaml указана серия exp001_doclaynet_finetune2. Проверьте путь на сервере.
+
+```bash
+python scripts/box_order/baselines.py mineru
+python scripts/box_order/baselines.py yolo --weights outputs/doclayout_yolo/exp001_doclaynet_finetune2/weights/best.pt
+```
+
+По умолчанию используются data/mineru_layout/val/annotations.jsonl и
+data/processed/mineru_layout/test/annotations.jsonl. Другие пути задаются через
+`--val` и `--test`. Хеши JSONL должны совпасть с Б5. Для YOLO нужны data/splits/val.txt
+и data/splits/test.txt со ссылками на оригиналы тех же страниц. Для MinerU нужны
+обработанные изображения рядом с JSONL. Используются базовые веса MinerU2.5-Pro-2605-1.2B
+без адаптера, тот же запрос, декодирование и фильтрация классов, что и в Б5.
+
+YOLO получает исходные страницы при imgsz=1120. Координаты предсказаний переводятся
+в шкалу 0–1000. При параметре iou=0.7 собираются кандидаты от conf=0.001.
+Выбирается максимальный micro F1@0.75 на val по сетке 0.001 и 0.01–0.99 с шагом 0.01.
+При равенстве остаётся меньший порог. Он фиксируется для test. Результат val для YOLO
+учитывает эту настройку. Для сопоставления на новых документах используйте test.
+Входная подготовка и предобучение у моделей различаются.
+
+В outputs/box_order/baselines/comparison.md сохраняется сравнение с Б5 final.
+В подкаталогах mineru и yolo лежат val и test с protocol.json, summary.json, by_class.json,
+b5_pages.json и predictions.json. Дополнительно сохраняются сырые ответы MinerU и кандидаты
+YOLO с confidence. JSON с калибровкой лежит в yolo/calibration.json. Существующий каталог
+модели защищён от перезаписи. Для новой серии передайте обеим командам одинаковый `--output`.

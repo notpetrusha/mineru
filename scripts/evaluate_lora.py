@@ -161,7 +161,7 @@ def load_vision_weights(model, checkpoint_path):
     )
 
 
-def load_model(model_path, adapter_path, vision_enabled=False):
+def load_base_model(model_path):
     print("Loading processor...")
 
     processor = AutoProcessor.from_pretrained(
@@ -178,6 +178,11 @@ def load_model(model_path, adapter_path, vision_enabled=False):
         trust_remote_code=True,
     )
 
+    return base_model, processor
+
+
+def load_model(model_path, adapter_path, vision_enabled=False):
+    base_model, processor = load_base_model(model_path)
     print("Loading LoRA adapter...")
 
     model = PeftModel.from_pretrained(
