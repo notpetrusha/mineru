@@ -1,0 +1,16 @@
+{
+  "root": "/Users/vika/Projects/mineru/outputs",
+  "runs": 74,
+  "skipped": {
+    "experiments/exp001_baseline/evaluation/legacy": "Missing b5_pages.json or page_results.json",
+    "experiments/exp002_lora_r32/evaluation": "Missing b5_pages.json or page_results.json",
+    "experiments/exp003_lora_r16_6epochs/evaluation": "Missing b5_pages.json or page_results.json",
+    "experiments/exp004_lora_r32_vit_last4_epoches12/evaluation/best": "Missing b5_pages.json or page_results.json",
+    "experiments/exp005_lora_r16_vit_last4_epoches6/evaluation/best": "Missing b5_pages.json or page_results.json",
+    "experiments/exp006_lora_r32_vit_last4_epoches6/evaluation/best": "Missing b5_pages.json or page_results.json",
+    "experiments/exp007_lora_r32_12epochs/evaluation": "Missing b5_pages.json or page_results.json",
+    "experiments/exp008_lora_r32_vit_last4_epoches12_fp32/evaluation/best": "Missing b5_pages.json or page_results.json",
+    "experiments/exp009_lora_r16_vit_last4_epoches6_fp32/evaluation/best": "Missing b5_pages.json or page_results.json"
+  },
+  "assumed_page_results_iou_threshold": 0.5
+}
