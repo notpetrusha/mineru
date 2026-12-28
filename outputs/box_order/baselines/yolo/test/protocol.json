@@ -1,0 +1,8 @@
+{
+  "model": "yolo",
+  "weights": "outputs/doclayout_yolo/weights/best.pt",
+  "split": "test",
+  "annotations_sha256": "4be1365426e3bd5ec82b83a7a2cf2aea081ff7e8a6ee1c80fd3201e12487d6f6",
+  "confidence": 0.48,
+  "image_size": 1120
+}
